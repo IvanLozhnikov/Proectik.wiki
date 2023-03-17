@@ -32,4 +32,4 @@ Branch Releases. Ветка, в которой происходит тестир
 
 * Шоб посмотреть ветки: git remote show origin
 
-Далее для изучения [сюда](https://github.com/IvanLozhnikov/Proectik/wiki/Ветки)
+Далее для изучения [сюда](https://git-scm.com/book/ru/v2/Ветвление-в-Git-Основы-ветвления-и-слияния)
