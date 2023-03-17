@@ -4,4 +4,4 @@ Welcome to the Proectik wiki!
 
 [Участники](https://github.com/IvanLozhnikov/Proectik/wiki/Autors)
 
-[Git структура]()
+[Git структура](https://github.com/IvanLozhnikov/Proectik/wiki/Git-структура)
